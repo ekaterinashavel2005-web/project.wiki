@@ -9,6 +9,8 @@
 - [Evaluation](Evaluation) — оценка идей экспертами и выбор победителя
 - [Concept](Concept) — концепция, устав, классификация, экономика
 - [Stakeholders](Stakeholders) — реестр заинтересованных сторон
+- [Team](https://github.com/ekaterinashavel2005-web/project/wiki/Team) — команда, RACI, должностные инструкции
+- [Development](https://github.com/ekaterinashavel2005-web/project/wiki/Development) — процесс разработки, Scrum, Kanban
 
 
 ## Эксперты, участвовавшие в оценке
