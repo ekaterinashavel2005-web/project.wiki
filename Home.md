@@ -11,6 +11,10 @@
 - [Stakeholders](Stakeholders) — реестр заинтересованных сторон
 - [Team](https://github.com/ekaterinashavel2005-web/project/wiki/Team) — команда, RACI, должностные инструкции
 - [Development](https://github.com/ekaterinashavel2005-web/project/wiki/Development) — процесс разработки, Scrum, Kanban
+- [Requirements](https://github.com/ekaterinashavel2005-web/project/wiki/Requirements) — функциональные требования и сценарии
+- [Non-functional-requirements](https://github.com/ekaterinashavel2005-web/project/wiki/Non-functional-requirements) — нефункциональные требования
+- [Architecture](https://github.com/ekaterinashavel2005-web/project/wiki/Architecture) — HLD-диаграмма и компоненты
+- [WBS](https://github.com/ekaterinashavel2005-web/project/wiki/WBS) — структурная декомпозиция и бэклог
 
 
 ## Эксперты, участвовавшие в оценке
