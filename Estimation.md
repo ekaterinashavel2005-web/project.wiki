@@ -28,12 +28,21 @@
 | #14 | Экспорт карточек в JSON | M3 | could | 5 |
 | #15 | Сохранение прогресса между сессиями | M3 | could | 8 |
 
+## Итерации
+Длительность итерации — 2 недели.
+- Iteration 1: 12 Nov – 25 Nov 2026 (#3, #4, #7, #8, #10, #11)
+- Iteration 2: 26 Nov – 9 Dec 2026 (#5, #6, #9)
+- Iteration 3: 10 Dec – 23 Dec 2026 (#12, #13, #14, #15)
+
+Планирование по датам и зависимостям — в GitHub Project, view «Roadmap»: https://github.com/users/ekaterinashavel2005-web/projects/1/views/3
+
 ## Правило перевода часов в дни
 Дни = часы / (исполнителей × 6 ч в день), округление вверх.
 
 ## Критический путь
-Загрузка (#8) → парсер (#4) → генератор (#9) → сессия повторения (#5, #6) → экспорт (#14) → README (#12). Для уточнения зависимостей см. связи в GitHub.
+Загрузка (#8) → парсер (#4) → генератор (#9) → сессия повторения (#5, #6) → экспорт (#14) → README (#12). Связи «blocked by» заведены в GitHub: #4←#8, #9←#4, #5←#9, #6←#9, #14←#5,#6, #12←#14.
 
 ## Ссылки
-- GitHub Project: https://github.com/ekaterinashavel2005-web/project/projects
+- GitHub Project: https://github.com/users/ekaterinashavel2005-web/projects/1
+- Roadmap: https://github.com/users/ekaterinashavel2005-web/projects/1/views/3
 - Milestones: https://github.com/ekaterinashavel2005-web/project/milestones
