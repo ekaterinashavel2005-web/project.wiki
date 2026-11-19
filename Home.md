@@ -5,6 +5,7 @@
 и реестр заинтересованных сторон выбранной идеи.
 
 ## Навигация
+- [Budget](https://github.com/ekaterinashavel2005-web/project/wiki/Budget) — бюджет проекта и EVM
 - [Ideas](Ideas) — три сгенерированные идеи проектов
 - [Evaluation](Evaluation) — оценка идей экспертами и выбор победителя
 - [Concept](Concept) — концепция, устав, классификация, экономика
