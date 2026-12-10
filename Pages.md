@@ -13,6 +13,6 @@
 
 ## Проверка публикации
 
-[Workflow Deploy docs to GitHub Pages — запуск после включения Pages](https://github.com/ekaterinashavel2005-web/project/actions/runs/48511083969)
+[Успешный запуск workflow Deploy docs to GitHub Pages](https://github.com/ekaterinashavel2005-web/project/actions/runs/48511083969)
 
 Пользовательская документация хранится в docs/. Внутренние материалы проекта остаются в Wiki; конфигурация Jekyll исключает их из публичной сборки Pages.
